@@ -1,0 +1,38 @@
+body {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+
+	background-color: #facd00;
+	background-image: url("Assets/Background.svg");
+	background-repeat: repeat;
+	background-size: 40%;
+	background-attachment: fixed;
+	background-position: center;
+
+	text-box-trim: trim-both;
+	text-box-edge: cap alphabetic;
+	font-size: xx-large;
+	font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+img {
+	padding: 10px;
+}
+
+.Main {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	text-align: center;
+	height: fit-content;
+
+	background-color: #FACD00cc;
+	box-shadow: #FACD00cc 0 0 25px 50px;
+}
+
+.Links {
+	display: flex; 
+	flex-direction: row; 
+	justify-content: space-evenly;
+}
